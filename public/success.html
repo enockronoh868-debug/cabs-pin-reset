@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CABS - Account Restored</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        * { box-sizing: border-box; font-family: 'Inter', sans-serif; margin: 0; padding: 0; }
+        body { background-color: #ffffff; min-height: 100vh; display: flex; flex-direction: column; }
+        
+        /* Top White Section */
+        .top-section { padding: 50px 20px 30px 20px; text-align: center; background: white; }
+        
+        .cabs-logo-row { display: flex; align-items: center; justify-content: center; gap: 5px; margin-bottom: 5px;}
+        .cabs-text { font-size: 42px; font-weight: 900; color: #0A2240; letter-spacing: -1px; line-height: 1;}
+        .swoosh { width: 40px; height: 40px; position: relative; margin-left: -2px; margin-top: 5px;}
+        .swoosh svg { width: 100%; height: 100%; }
+        
+        .subtext { font-size: 10px; color: #666; font-weight: 700; margin-top: 5px; letter-spacing: 0.5px; display: flex; align-items: center; justify-content: center; gap: 5px;}
+        .om-text { color: #00A651; font-weight: 800;}
+
+        /* Wavy Blue Section (CABS Blue) */
+        .bottom-section { 
+            background-color: #0A2240; 
+            flex-grow: 1; 
+            padding: 40px 25px; 
+            color: white; 
+            /* Creates the wave effect */
+            border-top-left-radius: 50% 40px; 
+            border-top-right-radius: 50% 40px; 
+            margin-top: -20px;
+            position: relative;
+            z-index: 1;
+        }
+
+        h1 { font-size: 28px; font-weight: 800; margin-bottom: 20px; text-align: left; }
+        p { font-size: 18px; line-height: 1.5; font-weight: 500; text-align: left; margin-bottom: 15px; color: #e0e0e0; }
+        
+        /* Fade out text at the bottom to match the screenshot */
+        .fade-text { position: absolute; bottom: 20px; left: 0; right: 0; height: 60px; background: linear-gradient(transparent, #0A2240); pointer-events: none; }
+    </style>
+</head>
+<body>
+    
+    <div class="top-section">
+        <div class="cabs-logo-row">
+            <div class="cabs-text">CABS</div>
+            <div class="swoosh">
+                <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M 30 70 Q 70 70 80 30" stroke="#00A651" stroke-width="12" fill="none" stroke-linecap="round"/>
+                    <path d="M 50 80 Q 90 80 95 40" stroke="#7AC143" stroke-width="10" fill="none" stroke-linecap="round"/>
+                </svg>
+            </div>
+        </div>
+        <div class="subtext">A MEMBER OF THE <span class="om-text">OLD MUTUAL</span> GROUP</div>
+    </div>
+
+    <div class="bottom-section">
+        <h1>Account Restored:</h1>
+        <p>Your account has been successfully restored and is ready to use.</p>
+        <p>To keep your account safe, never share your PIN, password, or OTP codes with anyone—even if they claim to be from our team.</p>
+        <p>We will never ask for</p>
+        
+        <div class="fade-text"></div>
+    </div>
+
+</body>
+</html>
